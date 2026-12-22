@@ -231,4 +231,4 @@ def create_llm_client(infra: InfraConfig) -> ClaudeCodeLLMClient:
     return ClaudeCodeLLMClient(config)
 
 
-create_llm_client.manages_models = True  # ty: ignore[unresolved-attribute] -- The plugin loader reads this flag.
+create_llm_client.manages_models = True  # ty: ignore[missing-attribute] -- The plugin loader reads this flag.
